@@ -1,0 +1,39 @@
+{
+  "source_repository": "https://github.com/roshanraj9136/dfd-fcg-degrade-to-detect",
+  "source_commit": "48be3ca6c7249977d0c6d60bba9ce1513f1a9f39",
+  "extraction_date": "2026-11-30",
+  "copied_files_sha256": {
+    "LICENSE": "39458e7af5dfed4d71921a93dbf6a300a9cd0a05dcfca165b3e50175e0bb3ded",
+    "scripts/train_gend.ps1": "e90d71094f35336b4e52df004b2015e9d453229ce858d74358f05c2efd48b1a6",
+    "results/training/gend_pe_train_log.jsonl": "dbfe4191607d8036e6649f48a91d85d161cfea606d76e30642890135921433ba",
+    "service/ens/train_gend.py": "bbbe5dc32ed017e094b626c948a1e55d9bbdbc481b0362a8ca21539350813fa0",
+    "service/ens/gend.py": "fd52de70a54061dae4c3bbece92550c2874a381d42f60f6ac17ce53dfffae27c",
+    "service/ens/sampling.py": "f0371a13d6c8ece74ef6eb721684fbe77d96930c9c55e0eaf9db32548a85af5c",
+    "service/ens/selection.py": "9d595eff0b84d390aeb143a6ce66445395a1fd8ceb5b9419fd45b188198c83e4",
+    "service/ens/build_store.py": "f8407bc985b730501d826ea863e63a607a35773ddfb0960e8665ab5f0b5922d7",
+    "service/train/train.py": "e60a3381277716ca341d8c65d15168e63017bd4f0c26a735c6cad096c9ef1b85",
+    "service/train/prep_crops.py": "818dd74e4bd0f7473d0a6b06cc646fa2637852ff74b99476a358d1f918ce6219",
+    "service/train/fit_readout.py": "3ef8f16dcdced4455f0a5e2525b2d59b9268fcc80ea1772f9b40fb36eb34301f",
+    "service/train/make_sets.py": "8398ea061e9310f08f45e28f3fcba8e067975aa891d4605d4ae3f4f6d22406ec",
+    "service/train/make_sets_gated.py": "51a267eb3dfa040df9226b97590cf457ef07d1a5c3ce7be7d1c6ebccce10a052",
+    "service/train/make_sets_more.py": "58e36a7fa47cc9ebacb5f684f60594a49bb0a8bd3967bd8074da053666fd6b1c",
+    "service/app/pipeline.py": "c89c480c7036e6ba24e2b32e3caa4563f935f491ccd6a5d526322f16704b6a76",
+    "service/app/gend_live.py": "b5b8ada701784aad0d71f33db3c6cccb8c62ae6dcc678001c9ad1fbd15033025",
+    "service/app/reliability.py": "6575f2d0fd1abb0021fc113415b429677d70c75bfff0fdc790b4e8f207ad8b28",
+    "service/app/model.json": "47264e78d16b0e4cd9c77263726946b1142dc20d7c680206ceee82989e2c6f3e",
+    "qa/__init__.py": "8bd7d67f7097791cb37aa906ad09cf2d7c4561251e3298265477e57f4de4d433",
+    "qa/config.py": "ecdfe50f64812f539b4aff954b076f5a9d2553c3fc08dd638b3059bb9d0ca4bc",
+    "qa/conditions.py": "30acb62b131061baa45417d470d6a94a972875a2f4d898102e30d3d16a9fe758",
+    "qa/engine.py": "804a5c6d221df859b23a6590d48795e11271663972478b3ae1744302fdefc6cf",
+    "qa/prep.py": "dd50552e8c11982f4830ee91c5b5c06679ce87e17ac98292f2e8a2d95e6e3763",
+    "qa/probes.py": "60164a86a699ce338b0b5d6dcd0f1c44c926bc8a236acc2622223ef4cb77f186",
+    "qa/manifest.py": "6cda09ee8064408525848eca379dcb239f0dd01e164538ba5e0f74e879d46ec6",
+    "qa/quality.py": "0ce1be5fc3246de224578f64ddabed8f7cb1ec01f1525bde897da0bf210e23c0",
+    "qa/methods.py": "76a75ef90f4f2cc5f8d9eb42fc6a8f8d5d743d5ebfe7b08dd5ce073408f7ce13"
+  },
+  "deployed_gend_pe_checkpoint_sha256": "4a80c7c2ff0d6eb1b24b7b2538964eadebc9e1df502ae44857b211c9c6dce66a",
+  "upstream_commits": {
+    "DFD-FCG": "3c0b8408ea5027b2b642d8d17ea13b8aa43e02b4",
+    "GenD": "387a42266dd385fbe8f7626c5d3aa03eea3bfaab"
+  }
+}

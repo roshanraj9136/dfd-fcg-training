@@ -1,0 +1,20 @@
+This repository extracts Roshan Raj's training code from
+https://github.com/roshanraj9136/dfd-fcg-degrade-to-detect
+The source commit and exact copied-file hashes are recorded in ORIGIN.json.
+
+The MIT license covers code authored for this project. Upstream code and weights
+must be obtained separately under their respective terms:
+
+DFD-FCG (Han, Huang, Hua, Chen; CVPR 2025)
+https://github.com/aiiu-lab/DFD-FCG
+The authors' model code and checkpoint are research-only and are not redistributed.
+
+GenD (Yermakov et al.; WACV 2026)
+https://github.com/yermandy/GenD
+Upstream model code is loaded from a separate checkout; credit remains with its authors.
+
+face-alignment (Bulat & Tzimiropoulos), BSD-3-Clause
+https://github.com/1adrianb/face-alignment
+
+Dataset licenses and access conditions remain applicable. No dataset videos or
+face frames are redistributed. The archived training log contains aggregate metrics.
