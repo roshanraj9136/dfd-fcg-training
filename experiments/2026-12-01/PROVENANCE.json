@@ -1,0 +1,32 @@
+{
+  "source_repo": "https://github.com/roshanraj9136/dfd-fcg-degrade-to-detect",
+  "source_commit": "96beaff8e0b2f49d73372a4df3c7e5dc5aca1df3",
+  "status": "All candidates rejected; production unchanged",
+  "files_sha256": {
+    "service/ens/residual_fusion.py": "7efb04ae24de3bb76d539b5d61c34cb921c47446849024da24432611caeabcb7",
+    "service/ens/feature_head.py": "813e8894b4367ac6f752bdbfcdbe99d09eb568565d1919d50aeb633de5c8b485",
+    "service/ens/mlp_head.py": "cd709828064c6f5e7ecdd13cf23f1dbe60b776ac4b250e9432a508775fc4ebcf",
+    "service/ens/weighted_fusion.py": "8fb8cf0e48eeda16624efc6e7ac9d44c826e5eb8382c6216b9794b4484e190bd",
+    "service/ens/data.py": "8c7ca692c1d87ddfd82e6e151a6301f8788f12a82a9b0aa87f9ffc7d878eeaed",
+    "service/app/reliability.py": "2690913dae68c4fad331ec6c0dba65a7ba7a04ca825f9b4f745fec85fc15d671",
+    "service/app/fusion.json": "dbcbbaf8fe48c144202c7edcb632e3439cd040091b3c42f16b2cf8c19811f022",
+    "service/app/model.json": "47264e78d16b0e4cd9c77263726946b1142dc20d7c680206ceee82989e2c6f3e",
+    "tests/test_residual_fusion.py": "1c38a7b2c70f752599d672c8940a5c518991301960ef19b005010aa88d631b2b",
+    "tests/test_feature_head.py": "f82930554512d8a0d8ad5546edf2662765abf477084f24d843202e26850291a3",
+    "tests/test_mlp_head.py": "c6989df8e7d2770499f5517a48973f215c2a474b665b4906184c1a2202387d12",
+    "results/ensemble/FOLLOWUP_20261201.md": "f3ddc391de799a4c3993370ce42674fd0af6adfe496d94d2260a11578bb78a0c",
+    "results/ensemble/learned_heads_20261201.json": "40bd14fe834616e2545a9063d099125d488549b19da8aef5ebaff00713398e23",
+    "results/ensemble/learned_heads_20261201.npz": "a868abe636497e2c80015b71b9bf4838fcf11894c3287777c804c4ac9de5c1af",
+    "results/ensemble/residual_fusion/PLAN.md": "140d4d51d58107d85ece731d24e665c740b534cbfb88e53de92711a384bf06e0",
+    "results/ensemble/residual_fusion/selection.json": "f9d8b1a101f5db44df9c784a93c28f1b1516395f7136264ea948e1289c598121",
+    "results/ensemble/residual_fusion/test.json": "8690b35c08d72e0cdc57a4a9683cbc6fbdb41b8003ec452725c478cf062da514",
+    "results/ensemble/feature_head/PLAN.md": "605ef3751e8b6d4338d3b942ec5ffaa470bf601b30bcd98303dbd26ee077e8d4",
+    "results/ensemble/feature_head/heads.json": "ef08240e275c7782fe7570a6628a7359dce05f7b73809f9fc376936e5a85a47f",
+    "results/ensemble/feature_head/selection.json": "dd7ceb6ba6beb6f901c36cef0c514615c96845d468022ac79461df380ac4aeef",
+    "results/ensemble/mlp_head/PLAN.md": "330ba3bd24329842961a7e29d0ea6c3071f81874531cff685e0dab3a5f2ae067",
+    "results/ensemble/mlp_head/selection.json": "06db3e85d225abc0e9958deb48476aa9da4cebe735bc837511ae121d7a1f4dd1"
+  },
+  "raw_training_videos_included": false,
+  "restricted_encoder_weights_included": false,
+  "project_owned_head_weights_included": true
+}

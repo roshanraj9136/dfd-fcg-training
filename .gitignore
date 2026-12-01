@@ -17,3 +17,6 @@ outputs/
 *.ckpt
 *.safetensors
 *.log
+
+# Only our published classifier heads; raw features/datasets remain excluded.
+!experiments/2026-12-01/results/ensemble/learned_heads_20261201.npz
