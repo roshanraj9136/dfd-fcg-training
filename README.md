@@ -5,8 +5,33 @@ Roshan Raj's training-code extraction from
 The Python source files are preserved from main-project commit
 `48be3ca6c7249977d0c6d60bba9ce1513f1a9f39`.
 [ORIGIN.json](ORIGIN.json) records their SHA-256 hashes and upstream revisions.
-This is the current reproducible source snapshot, with the original training
+This is the preserved historical source snapshot, with the original training
 run's metric log; it is not a claim that every helper remained unchanged since that run.
+
+## Latest training experiments (1 December 2026)
+
+[Current experiment snapshot](experiments/2026-12-01/results/ensemble/FOLLOWUP_20261201.md)
+contains the new residual-tree combiner, three ridge heads and two GPU neural
+heads (four checkpoints), plus protocols, all validation/test results, training
+losses and source hashes. The heads trained on 1,669 training videos; 212 cached
+DFDC IDs were excluded. No new raw videos were added to the dataset.
+
+**All new candidates failed their release checks; none is deployed.** The
+reported private face-swap/filter false negative remains unresolved. The results
+do not justify claiming improved accuracy. The original detector backbone and
+self-calibration/attribution contributions remain unchanged.
+
+The seven small project-owned heads are in a numeric-only NPZ archive; no raw
+features, face images or upstream backbone weights are included. Exact source
+hashes are in [PROVENANCE.json](experiments/2026-12-01/PROVENANCE.json). Original
+root training files and `ORIGIN.json` remain preserved independently.
+
+To reproduce, enter `experiments/2026-12-01` and follow its results guide with a
+fresh `--output` directory and the authorized local feature caches. Cached-score
+experiments require NumPy; training the small MLP additionally requires PyTorch.
+The default MLP run uses CUDA. The full video-processing stack is not imported.
+Run `python scripts/verify_experiments.py` from the repository root to check the
+new snapshot's hashes without loading models.
 
 ## Main files
 
@@ -136,4 +161,5 @@ Extraction checks do not reproduce a full training run.
 
 MIT applies to Roshan Raj's project code. DFD-FCG (Han et al.) and GenD
 (Yermakov et al.) retain their own authorship and licensing. See [NOTICE](NOTICE).
-No dataset videos, face frames, tokens or neural-network checkpoints are included.
+No dataset videos, face frames, tokens or restricted backbone checkpoints are included.
+The newer experiments include only our small trained classifier-head parameters.
